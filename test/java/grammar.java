@@ -101,3 +101,10 @@
     }
   [keyword return] [variable Foo].[keyword class];
 }
+
+[keyword public] [keyword record] [type&def Pair]<[type&def A], [type&def B]>([type&local A] [def a], [type&local B] [def b]) [keyword implements] [type Serializable] {
+  [keyword public] [def&property Pair] {
+    [type int] [def&local record] [operator =] [number 1];
+    [variable-2 record] [operator =] [number 2];
+  }
+}
