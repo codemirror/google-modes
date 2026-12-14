@@ -175,3 +175,40 @@ foo =
       }
       
     };
+
+public record Counter(long value) {
+  public Counter {
+    
+    checkArgument(value > 0);
+    
+  }
+  
+  Counter {
+    
+  }
+}
+
+public record Pair<A, B>(
+    A a,
+    B b)
+    implements Serializable {
+  public Pair {
+    
+  }
+}
+
+public class Outer {
+  public record Inner(long value) {
+    public Inner {
+      
+    }
+  }
+  
+  void method() {
+    record Local(int x) {
+      Local {
+        
+      }
+    }
+  }
+}
